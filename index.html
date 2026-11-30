@@ -76,8 +76,7 @@
     <!-- 14 PUBLISHED WORKS -->
     <section class="room-white" id="publications">
       <div class="inner">
-        <h2 class="room-h2" id="w-title"></h2>
-        <p class="room-lead" id="w-lead"></p>
+        <h2 class="room-h2" id="w-title" style="margin-bottom:28px;"></h2>
 
         <div class="poster-showcase" id="poster-showcase"></div>
 
@@ -202,7 +201,6 @@
             ["#contact", "Contact"]
           ],
           wTitle: "14 Published Works",
-          wLead: "Scroll the filmstrip or click any numbered entry (14 to 01) below to inspect its full Graphical Abstract, summary, and verified DOI.",
           axesTitle: "Three Axes of Dynamic Solids",
           axesLead: "Rather than isolated niches, my research operates across three coupled axes: internal molecular freedom, external stimuli, and emergent macroscopic behavior.",
           axes: [
@@ -252,7 +250,6 @@
             ["#contact", "Contacto"]
           ],
           wTitle: "14 Artículos Publicados",
-          wLead: "Desliza la galería horizontal o haz clic en cualquier entrada numerada (14 a 01) para desplegar su Graphical Abstract completo, resumen y DOI verificado.",
           axesTitle: "Tres Ejes de los Sólidos Dinámicos",
           axesLead: "Más que líneas aisladas, mi investigación conecta tres ejes acoplados: libertad molecular interna, estímulos externos y respuestas macroscópicas emergentes.",
           axes: [
@@ -304,7 +301,6 @@
 
         // Poster Showcase + Filmstrip
         document.getElementById("w-title").textContent = ex.wTitle;
-        document.getElementById("w-lead").textContent = ex.wLead;
         const cover = D.publications.find((p) => p.number === 10);
         document.getElementById("poster-showcase").innerHTML = `
           <button type="button" class="poster-frame" data-zoom="${cover.id}">
