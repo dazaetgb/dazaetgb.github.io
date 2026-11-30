@@ -2,8 +2,40 @@
 // Edit Markdown files in posts/ and run `python build_posts.py`.
 window.BLOG_POSTS = [
   {
+    "slug": "2026-11-24-google-antigravity-science",
+    "date": "2026-11-24",
+    "added": "2026-11-30T12:00:00",
+    "status": {
+      "en": "Update",
+      "es": "Actualización"
+    },
+    "type": {
+      "en": "Research Support",
+      "es": "Apoyo a la investigación"
+    },
+    "title": {
+      "en": "Selected for Google Antigravity's Science Program",
+      "es": "Seleccionado para el programa científico de Google Antigravity"
+    },
+    "sourceAuthor": "Google Antigravity for Science",
+    "sourceVenue": "Accelerate Scientific Workflows Program",
+    "sourceUrl": "https://antigravity.google/use-cases/science",
+    "tags": [
+      "AI",
+      "Google Antigravity",
+      "Scientific Workflows"
+    ],
+    "summary": {
+      "en": "Happy to share that Google granted me six months of free upgraded access to Google Antigravity (Gemini 4 Argon & Carbon) as part of its program for 10,000 scientists.",
+      "es": "Feliz de compartir que Google me otorgó seis meses de acceso gratuito de nivel superior a Google Antigravity (Gemini 4 Argon y Carbon) dentro de su programa para 10,000 científicos."
+    },
+    "bodyHtml": "<p>I am very happy to share that I have been selected for Google&#x27;s <strong>Accelerate Scientific Workflows in Google Antigravity</strong> program for 10,000 scientists. Google granted me <strong>six months of free access to Google Antigravity&#x27;s highest usage tier</strong> (through <strong>May 31, 2027</strong>), including <strong>Gemini 4 Argon</strong>, <strong>Gemini 4 Carbon</strong>, future frontier models, and the <strong>Science plugin</strong>.</p>\n<p>Grateful for this support—I am excited to put these tools to work across my computational chemistry, data analysis, and materials research workflows!</p>",
+    "file": "posts/2026-11-24-google-antigravity-science.md"
+  },
+  {
     "slug": "2026-11-25-terence-tao-mathematics-ai",
     "date": "2026-11-25",
+    "added": "2026-11-25T12:00:00",
     "status": {
       "en": "Currently watching / reading",
       "es": "Viendo / leyendo ahora"
@@ -31,35 +63,5 @@ window.BLOG_POSTS = [
     },
     "bodyHtml": "<h4>Why this caught my attention</h4>\n<p>Terence Tao&#x27;s ICM 2026 public lecture and companion essay (<a href=\"https://arxiv.org/abs/2608.16753\" target=\"_blank\" rel=\"noopener noreferrer\">arXiv:2608.16753</a>) steps past the usual hype about what AI can or cannot prove, and asks a deeper question that resonates strongly in chemistry and materials science as well: what are the real goals and values of scientific research when problem-solving becomes abundant?</p>\n<h4>Key ideas from Tao&#x27;s essay</h4>\n<ul>\n<li><strong>The research pipeline goes far beyond solving a problem:</strong> Tao breaks research into five stages: generating a proof, verifying it, clear exposition, community acceptance, and canonicalization into textbooks and shared theory. AI accelerates the first two stages, while the latter three remain fundamentally human.</li>\n<li><strong>The risk of &quot;proof indigestion&quot;:</strong> When automated tools produce valid but opaque outputs faster than humans can audit or digest them, peer review and genuine scientific understanding come under strain.</li>\n<li><strong>Culture, credit, and transparency:</strong> Tao argues for valuing synthesis, refereeing, exposition, human intellectual responsibility, and open disclosure of AI assistance.</li>\n</ul>",
     "file": "posts/2026-11-25-terence-tao-mathematics-ai.md"
-  },
-  {
-    "slug": "2026-11-24-google-antigravity-science",
-    "date": "2026-11-24",
-    "status": {
-      "en": "Update",
-      "es": "Actualización"
-    },
-    "type": {
-      "en": "Research Support",
-      "es": "Apoyo a la investigación"
-    },
-    "title": {
-      "en": "Selected for Google Antigravity's Science Program",
-      "es": "Seleccionado para el programa científico de Google Antigravity"
-    },
-    "sourceAuthor": "Google Antigravity for Science",
-    "sourceVenue": "Accelerate Scientific Workflows Program",
-    "sourceUrl": "https://antigravity.google/use-cases/science",
-    "tags": [
-      "AI",
-      "Google Antigravity",
-      "Scientific Workflows"
-    ],
-    "summary": {
-      "en": "Happy to share that Google granted me six months of free upgraded access to Google Antigravity (Gemini 4 Argon & Carbon) as part of its program for 10,000 scientists.",
-      "es": "Feliz de compartir que Google me otorgó seis meses de acceso gratuito de nivel superior a Google Antigravity (Gemini 4 Argon y Carbon) dentro de su programa para 10,000 científicos."
-    },
-    "bodyHtml": "<p>I am very happy to share that I have been selected for Google&#x27;s <strong>Accelerate Scientific Workflows in Google Antigravity</strong> program for 10,000 scientists. Google granted me <strong>six months of free access to Google Antigravity&#x27;s highest usage tier</strong> (through <strong>May 31, 2027</strong>), including <strong>Gemini 4 Argon</strong>, <strong>Gemini 4 Carbon</strong>, future frontier models, and the <strong>Science plugin</strong>.</p>\n<p>Grateful for this support—I am excited to put these tools to work across my computational chemistry, data analysis, and materials research workflows!</p>",
-    "file": "posts/2026-11-24-google-antigravity-science.md"
   }
 ];

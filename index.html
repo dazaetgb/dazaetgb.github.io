@@ -26,10 +26,10 @@
     </div>
   </header>
 
-  <!-- FULL-SCREEN EXHIBITION INDEX OVERLAY -->
-  <div class="overlay-index" id="overlay-index" role="dialog" aria-modal="true" aria-label="Exhibition index">
+  <!-- FULL-SCREEN INDEX OVERLAY -->
+  <div class="overlay-index" id="overlay-index" role="dialog" aria-modal="true" aria-label="Site index">
     <div style="display:flex;justify-content:space-between;align-items:center;">
-      <span style="font-family:var(--mono);font-size:12px;color:var(--amber);">EXHIBITION FLOOR PLAN</span>
+      <span id="ov-title" style="font-family:var(--mono);font-size:12px;color:var(--amber);">SITE INDEX</span>
       <button type="button" class="ex-pill" id="index-close">Close [X]</button>
     </div>
     <ul class="ov-list" id="ov-list"></ul>
@@ -41,39 +41,41 @@
   </div>
 
   <main>
-    <!-- ROOM I: INTERACTIVE POLARIZED LIGHT MICROSCOPY & JUMPING CRYSTALS -->
-    <section class="pom-room" id="room-stage">
+    <!-- INTERACTIVE POLARIZED LIGHT MICROSCOPY & JUMPING CRYSTALS -->
+    <section class="pom-room" id="stage">
       <div class="pom-canvas-wrap">
         <canvas id="pom-canvas" aria-label="Interactive polarized optical microscopy stage with jumping organic crystals"></canvas>
       </div>
       <div class="pom-hud">
-        <div class="pom-top">
-          <span id="pom-kicker"></span>
-          <span id="pom-readout">POLARIZER: 28 DEG | STAGE: 298 K</span>
+        <div class="pom-head-block">
+          <div class="pom-top">
+            <span id="pom-kicker"></span>
+            <span id="pom-readout">POLARIZER: 28 DEG | STAGE: 298 K</span>
+          </div>
+          <nav class="hero-index" id="hero-index" aria-label="Quick navigation"></nav>
         </div>
         <div class="pom-center">
           <h1 class="pom-h1" id="pom-h1"></h1>
           <p class="pom-sub" id="pom-sub"></p>
-          <p style="font-family:var(--mono);font-size:12px;color:var(--amber);margin:0;" id="pom-affil"></p>
+          <p class="pom-affil" id="pom-affil"></p>
         </div>
         <div class="pom-stage-bar">
-          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+          <div class="pom-btn-row">
             <button type="button" class="pom-btn" id="btn-jump"></button>
             <button type="button" class="pom-btn ghost" id="btn-reset"></button>
           </div>
-          <label style="font-family:var(--mono);font-size:11.5px;color:#d5dce6;display:flex;align-items:center;gap:10px;">
+          <label class="pom-slider-lbl">
             <span id="pol-lbl">Analyzer (0-90 deg)</span>
             <input type="range" id="pol-slider" min="0" max="90" value="28" style="accent-color:var(--cyan);cursor:pointer;">
           </label>
-          <span style="font-family:var(--mono);font-size:11px;color:var(--cyan);" id="pom-hint"></span>
+          <span class="pom-hint" id="pom-hint"></span>
         </div>
       </div>
     </section>
 
-    <!-- ROOM II: EXHIBITION OF 14 PUBLISHED WORKS (STARK WHITE MUSEUM WALL) -->
-    <section class="room-white" id="room-works">
+    <!-- 14 PUBLISHED WORKS -->
+    <section class="room-white" id="publications">
       <div class="inner">
-        <p class="room-num">ROOM II - PUBLISHED ARCHIVE (14 TO 01)</p>
         <h2 class="room-h2" id="w-title"></h2>
         <p class="room-lead" id="w-lead"></p>
 
@@ -89,20 +91,18 @@
       </div>
     </section>
 
-    <!-- ROOM III: 3-AXIS CONCEPTUAL RESEARCH MAP (DARKROOM) -->
-    <section class="room-dark" id="room-axes">
+    <!-- 3-AXIS CONCEPTUAL RESEARCH MAP -->
+    <section class="room-dark" id="research">
       <div class="inner">
-        <p class="room-num">ROOM III - CONCEPTUAL FRAMEWORK</p>
         <h2 class="room-h2" id="ax-title"></h2>
         <p class="room-lead" id="ax-lead"></p>
         <div class="axis-grid" id="axis-grid"></div>
       </div>
     </section>
 
-    <!-- ROOM IV: EXHIBITION CREDITS - MENTORSHIP, AWARDS & OUTREACH (WHITE WALL) -->
-    <section class="room-white" id="room-credits">
+    <!-- MENTORSHIP, AWARDS & OUTREACH -->
+    <section class="room-white" id="mentorship">
       <div class="inner">
-        <p class="room-num">ROOM IV - PEOPLE, HONORS &amp; PUBLIC SCIENCE</p>
         <h2 class="room-h2" id="cr-title"></h2>
         <p class="room-lead" id="cr-lead"></p>
         <div class="credits-grid" style="margin-bottom:52px;">
@@ -122,22 +122,20 @@
       </div>
     </section>
 
-    <!-- ROOM V: READING ROOM & NOTES (DARKROOM / SALON) -->
-    <section class="room-dark" id="room-reading">
+    <!-- NOTES & UPDATES (BLOG FROM posts/*.md) -->
+    <section class="room-dark" id="notes">
       <div class="inner">
-        <p class="room-num">ROOM V - READING ROOM &amp; NOTES</p>
         <h2 class="room-h2" id="rd-title"></h2>
         <p class="room-lead" id="rd-lead"></p>
-        <div id="rd-feed" style="display:grid;gap:22px;"></div>
+        <div id="rd-feed" class="rd-feed"></div>
       </div>
     </section>
 
-    <!-- ROOM VI: HORIZON, FUTURE GROUP & CONTACT (WHITE WALL) -->
-    <section class="room-white" id="room-horizon">
+    <!-- HORIZON, FUTURE GROUP & CONTACT -->
+    <section class="room-white" id="contact">
       <div class="inner">
-        <p class="room-num">ROOM VI - HORIZON &amp; DIALOGUE</p>
         <h2 class="room-h2" id="hz-title"></h2>
-        <blockquote style="font-family:var(--display);font-size:clamp(1.4rem,2.5vw,2.1rem);line-height:1.3;margin:0 0 32px;padding-left:22px;border-left:3px solid #a35a0b;" id="hz-quote"></blockquote>
+        <blockquote class="hz-quote" id="hz-quote"></blockquote>
         <div class="credits-grid" style="align-items:start;">
           <div>
             <p style="color:var(--ink-muted);margin:0 0 18px;" id="hz-bio"></p>
@@ -179,22 +177,31 @@
 
       const EX = {
         en: {
-          kicker: "EXHIBITION I - CROSS-POLARIZED HOT STAGE",
+          kicker: "CROSS-POLARIZED HOT STAGE",
           h1: "Crystals That Bend, Glow & Leap.",
           sub: "Dazaet Galicia-Badillo - Ph.D. in Chemical Sciences (Honors, UNAM). Exploring how molecular motion inside organic crystals and metal-organic frameworks manifests as macroscopic mechanical and optical phenomena.",
           jump: "Heat Stage -> Trigger Salient Jump",
           reset: "Cool & Reset",
           hint: "Move pointer to rotate polarizer - click stage to jump",
           hintTouch: "Use analyzer slider or tap button to trigger jump",
+          ovTitle: "SITE INDEX",
+          indexLabel: "Index:",
           rooms: [
-            ["I", "#room-stage", "Polarized Hot Stage"],
-            ["II", "#room-works", "14 Published Works & Cover"],
-            ["III", "#room-axes", "3-Axis Research Map"],
-            ["IV", "#room-credits", "Mentored People & Awards"],
-            ["V", "#room-reading", "Reading Room & Blog"],
-            ["VI", "#room-horizon", "Future Program & Contact"]
+            ["01", "#stage", "Home & Polarized Stage"],
+            ["02", "#publications", "14 Published Works & Cover"],
+            ["03", "#research", "3-Axis Research Map"],
+            ["04", "#mentorship", "Mentored People & Awards"],
+            ["05", "#notes", "Notes & Updates"],
+            ["06", "#contact", "Future Program & Contact"]
           ],
-          wTitle: "Exhibition of 14 Published Works",
+          quickNav: [
+            ["#publications", "14 Published Works"],
+            ["#research", "Research Map"],
+            ["#mentorship", "Mentorship & Awards"],
+            ["#notes", "Notes & Updates"],
+            ["#contact", "Contact"]
+          ],
+          wTitle: "14 Published Works",
           wLead: "Scroll the filmstrip or click any numbered entry (14 to 01) below to inspect its full Graphical Abstract, summary, and verified DOI.",
           axesTitle: "Three Axes of Dynamic Solids",
           axesLead: "Rather than isolated niches, my research operates across three coupled axes: internal molecular freedom, external stimuli, and emergent macroscopic behavior.",
@@ -220,22 +227,31 @@
           ]
         },
         es: {
-          kicker: "SALA I - PLATINA CALIENTE CON LUZ POLARIZADA",
+          kicker: "PLATINA CALIENTE CON LUZ POLARIZADA",
           h1: "Cristales Que Se Doblan, Brillan y Saltan.",
           sub: "Dazaet Galicia-Badillo - Doctor en Ciencias Químicas (Mención Honorífica, UNAM). Investigando cómo el movimiento molecular en cristales orgánicos y MOFs se manifiesta en fenómenos mecánicos y ópticos macroscópicos.",
           jump: "Calentar Platina -> Disparar Salto",
           reset: "Enfriar y Reiniciar",
           hint: "Mueve el cursor para girar el polarizador - haz clic para saltar",
           hintTouch: "Desliza el analizador o toca el botón para disparar el salto",
+          ovTitle: "ÍNDICE DEL SITIO",
+          indexLabel: "Índice:",
           rooms: [
-            ["I", "#room-stage", "Platina Polarizada"],
-            ["II", "#room-works", "14 Artículos y Portada"],
-            ["III", "#room-axes", "Mapa en 3 Ejes"],
-            ["IV", "#room-credits", "Personas Mentoradas y Premios"],
-            ["V", "#room-reading", "Sala de Lectura y Blog"],
-            ["VI", "#room-horizon", "Futuro y Contacto"]
+            ["01", "#stage", "Inicio y Platina Polarizada"],
+            ["02", "#publications", "14 Artículos y Portada"],
+            ["03", "#research", "Mapa en 3 Ejes"],
+            ["04", "#mentorship", "Personas Mentoradas y Premios"],
+            ["05", "#notes", "Notas y Actualizaciones"],
+            ["06", "#contact", "Futuro y Contacto"]
           ],
-          wTitle: "Exhibición de 14 Trabajos Publicados",
+          quickNav: [
+            ["#publications", "14 Artículos"],
+            ["#research", "Ejes de Investigación"],
+            ["#mentorship", "Mentoría y Premios"],
+            ["#notes", "Notas y Actualizaciones"],
+            ["#contact", "Contacto"]
+          ],
+          wTitle: "14 Artículos Publicados",
           wLead: "Desliza la galería horizontal o haz clic en cualquier entrada numerada (14 a 01) para desplegar su Graphical Abstract completo, resumen y DOI verificado.",
           axesTitle: "Tres Ejes de los Sólidos Dinámicos",
           axesLead: "Más que líneas aisladas, mi investigación conecta tres ejes acoplados: libertad molecular interna, estímulos externos y respuestas macroscópicas emergentes.",
@@ -269,8 +285,13 @@
         document.documentElement.lang = L;
         document.getElementById("lang-btn").textContent = L === "en" ? "ES" : "EN";
 
+        document.getElementById("ov-title").textContent = ex.ovTitle;
         document.getElementById("ov-list").innerHTML = ex.rooms.map(([n, href, lbl]) => `
           <li><a href="${href}"><span>${n}</span>${U.escapeHtml(lbl)}</a></li>`).join("");
+
+        document.getElementById("hero-index").innerHTML =
+          `<span class="hero-index-lbl">${U.escapeHtml(ex.indexLabel)}</span>` +
+          ex.quickNav.map(([href, lbl]) => `<a class="hero-index-link" href="${href}">${U.escapeHtml(lbl)}</a>`).join("");
 
         document.getElementById("pom-kicker").textContent = ex.kicker;
         document.getElementById("pom-h1").textContent = ex.h1;
@@ -281,7 +302,7 @@
         const isTouch = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
         document.getElementById("pom-hint").textContent = isTouch ? ex.hintTouch : ex.hint;
 
-        // Room II: Poster Showcase + Filmstrip
+        // Poster Showcase + Filmstrip
         document.getElementById("w-title").textContent = ex.wTitle;
         document.getElementById("w-lead").textContent = ex.wLead;
         const cover = D.publications.find((p) => p.number === 10);
@@ -290,7 +311,7 @@
             <img src="${cover.image}" alt="ChemPhotoChem Front Cover" width="320" height="400" decoding="async" loading="lazy">
             <div class="poster-cap">#10 - ${U.escapeHtml(t.publications.cover)} - ${U.escapeHtml(cover.journal)} (2026)</div>
           </button>
-          <div style="min-width:0;">
+          <div style="min-width:0;max-width:100%;overflow:hidden;">
             <p style="font-family:var(--mono);font-size:11.5px;color:#a35a0b;margin:0 0 12px;">GRAPHICAL ABSTRACT FILMSTRIP (SCROLL HORIZONTALLY ->)</p>
             <div class="filmstrip-wrap">
               ${D.publications.map((p) => `
@@ -336,12 +357,12 @@
         document.getElementById("cr-awards").innerHTML = D.awards.map((a) => `
           <li><span class="c-yr">${U.escapeHtml(a.year)}</span><div><p class="c-name">${U.escapeHtml(a.title[L])} <span style="font-weight:400;color:#545a64;">- ${U.escapeHtml(a.institution[L])}</span></p><p class="c-sub">${U.escapeHtml(a.detail[L])}</p></div></li>`).join("");
 
-        // Room V: Reading Room (Blog from posts/*.md)
+        // Notes & Updates (Blog from posts/*.md)
         const posts = window.BLOG_POSTS || [];
-        document.getElementById("rd-title").textContent = L === "en" ? "Reading Room & Notes" : "Sala de Lectura y Notas";
+        document.getElementById("rd-title").textContent = L === "en" ? "Notes & Updates" : "Notas y Actualizaciones";
         document.getElementById("rd-lead").textContent = L === "en"
-          ? "Talks, essays, papers, and books I am exploring right now."
-          : "Conferencias, ensayos, artículos y libros que estoy explorando actualmente.";
+          ? "Research updates, talks, essays, and papers I am exploring."
+          : "Actualizaciones de investigación, conferencias, ensayos y artículos que estoy explorando.";
         document.getElementById("rd-feed").innerHTML = posts.map((post) => `
           <article class="rd-card">
             <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:11.5px;color:var(--amber);margin-bottom:10px;">
@@ -400,7 +421,7 @@
                 <button type="button" class="acc-panel-fig" data-zoom="${p.id}" aria-label="${U.escapeHtml(t.zoomFig)}">
                   <img src="${p.thumb || p.image}" alt="Graphical abstract #${p.number}" width="244" height="150" loading="lazy" decoding="async">
                 </button>
-                <div>
+                <div style="min-width:0;max-width:100%;">
                   <p style="margin:0 0 12px;font-size:14.5px;line-height:1.58;">${U.escapeHtml(p.summary[L])}</p>
                   <p style="margin:0 0 12px;font-family:var(--mono);font-size:12px;color:#545a64;">
                     <em>${U.escapeHtml(p.journal)}</em>, ${U.escapeHtml(p.citation)}

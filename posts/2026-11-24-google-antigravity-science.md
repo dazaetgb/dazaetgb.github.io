@@ -1,6 +1,7 @@
 ---
 slug: 2026-11-24-google-antigravity-science
 date: 2026-11-24
+added: 2026-11-30T12:00:00
 status: Update
 status_es: Actualización
 type: Research Support

@@ -1,6 +1,7 @@
 ---
 slug: 2026-11-25-terence-tao-mathematics-ai
 date: 2026-11-25
+added: 2026-11-25T12:00:00
 status: Currently watching / reading
 status_es: Viendo / leyendo ahora
 type: Lecture & Essay
