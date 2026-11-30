@@ -771,13 +771,6 @@ window.SITE_DATA = {
             title: "What if I told you that crystals can be dynamic?",
             venue: "Boletín del Instituto de Química, UNAM (Vol. 19, pp. 16-17)",
             text: "Co-authored outreach essay explaining molecular rotors and solid-state dynamics to general readers."
-          },
-          {
-            year: "2022 - Present",
-            tag: "Digital & Press",
-            title: "Molecular Architect (@dazaetgb) & UNAM Global",
-            venue: "Instagram / X (#RealTimeChem) & UNAM Global media consultation (2022)",
-            text: "3D molecular rendering, everyday solid-state chemistry outreach, and scientific consulting for university journalism."
           }
         ],
         personalSlot: ""
@@ -958,13 +951,6 @@ window.SITE_DATA = {
             title: "¿Qué pensarías si te dijera que los cristales pueden ser dinámicos?",
             venue: "Boletín del Instituto de Química, UNAM (Vol. 19, pp. 16-17)",
             text: "Artículo de divulgación junto con Braulio Rodríguez-Molina sobre rotores moleculares y dinámica en estado sólido."
-          },
-          {
-            year: "2022 - Hoy",
-            tag: "Digital y Prensa",
-            title: "Arquitecto molecular (@dazaetgb) y UNAM Global",
-            venue: "Instagram / X (#RealTimeChem) y consulta científica para UNAM Global (2022)",
-            text: "Visualización 3D de moléculas, divulgación cotidiana de química del estado sólido y asesoría para periodismo universitario."
           }
         ],
         personalSlot: ""
